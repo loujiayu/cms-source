@@ -1,0 +1,42 @@
+[
+  {
+    "name": "红牛资源",
+    "api": "https://www.hongniuzy2.com/api.php/provide/vod/"
+  },
+  {
+    "name": "量子资源",
+    "api": "https://cj.lziapi.com/api.php/provide/vod/"
+  },
+  {
+    "name": "非凡资源",
+    "api": "https://api.ffzyapi.com/api.php/provide/vod/"
+  },
+  {
+    "name": "U酷资源",
+    "api": "https://api.ukuapi88.com/api.php/provide/vod/"
+  },
+  {
+    "name": "光速资源",
+    "api": "https://api.guangsuapi.com/api.php/provide/vod/"
+  },
+  {
+    "name": "最大资源",
+    "api": "https://api.zuidapi.com/api.php/provide/vod/"
+  },
+  {
+    "name": "豪华资源",
+    "api": "https://hhzyapi.com/api.php/provide/vod/"
+  },
+  {
+    "name": "虎牙资源",
+    "api": "https://www.huyaapi.com/api.php/provide/vod/"
+  },
+  {
+    "name": "极速资源",
+    "api": "https://jszyapi.com/api.php/provide/vod/"
+  },
+  {
+    "name": "iKun资源",
+    "api": "https://ikunzyapi.com/api.php/provide/vod/"
+  }
+]
